@@ -1,0 +1,9 @@
+week,market,net_sales,transactions,store_visits
+W1,Hong Kong,1600000,640,3000
+W2,Hong Kong,1200000,500,2900
+W1,Korea,1500000,625,2800
+W2,Korea,1000000,440,2790
+W1,Japan,2000000,800,3600
+W2,Japan,1300000,760,3500
+W1,Singapore,900000,400,1800
+W2,Singapore,950000,410,1850
