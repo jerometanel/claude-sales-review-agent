@@ -21,6 +21,14 @@ Method: data quality checks, then conversion and ATV per market, then an LMDI sp
 
 A typical run takes 3 turns and costs about USD 0.14. See `sample_output.txt` for a full report.
 
+To run it yourself:
+
+    python3 -m venv .venv
+    source .venv/bin/activate
+    pip install claude-agent-sdk pandas
+    export ANTHROPIC_API_KEY=your-key
+    python agent.py
+
 ## Evaluation
 
 Before trusting the agent, I tested it on four tricky files and wrote the expected behaviour before each run.
